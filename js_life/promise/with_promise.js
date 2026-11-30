@@ -14,7 +14,6 @@
 // Promise { <rejected> 'data is not recived' }
 
 //* handling the promise
-//* we have two ways 
 //* traditional ways by using the ( .then() and .catch())
 
 // mypromise.then((data)=>{
@@ -85,7 +84,7 @@ function orderedfood(){
 }
 
 
-function preparedfood(){
+function preparedfood(){7
     return new Promise ((resolve)=>{
         setTimeout(() => {
         console.log("your order is prepared");
@@ -114,6 +113,8 @@ function takeaway(){
 }
 
 //* traditional way 
+
+
 // orderedfood().then(()=>{
 //     return preparedfood()
 // }).then(()=>{
@@ -127,12 +128,12 @@ function takeaway(){
 
 
 //* modern way
-async function handing(){
-    await orderedfood()
-    await preparedfood()
-    await payment()
-    await takeaway()
-    console.log("Enjoy the meal 🍽️");
+// async function handing(){
+//     await orderedfood()
+//     await preparedfood()
+//     await payment()
+//     await takeaway()
+//     console.log("Enjoy the meal 🍽️");
     
-}
-handing()
+// }
+// handing()

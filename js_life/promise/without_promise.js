@@ -10,7 +10,7 @@ function orderedfood(callback){
 function preparedfood(callback){
     setTimeout(() => {
         console.log("your order is prepared");
-        callback()
+        callback()      
     }, 5000);
 }
 
@@ -28,7 +28,7 @@ function takeaway(callback){
         callback()
     }, 2000);
 }
-
+ 
 
 //* callback function
 //* callback hell
