@@ -65,7 +65,7 @@
 // console.log(Math.floor(Math.random()*(max-min+1))+min);
 
 //* 12 abs : it will always ignnore the negative values
-console.log(Math.abs(-10));
+// console.log(Math.abs(-10));
 
 
 
