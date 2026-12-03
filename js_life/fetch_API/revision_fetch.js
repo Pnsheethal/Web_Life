@@ -1,16 +1,16 @@
 let data = fetch("https://fakestoreapi.com/products/")
 
 //^ handling in traditional way
-// .then((result)=>{
-//     return result.json()
-// })
-// .then((fiinal)=>{
-//     console.log(fiinal);
-// })
-// .catch((error)=>{
-//     console.log(error);
+.then((result)=>{
+    return result.json()
+})
+.then((fiinal)=>{
+    console.log(fiinal);
+})
+.catch((error)=>{
+    console.log(error);
     
-// })
+})
 
 //^ handling in modern apporach
 async function handling(){

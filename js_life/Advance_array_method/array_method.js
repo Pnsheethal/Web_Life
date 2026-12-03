@@ -105,7 +105,7 @@
 
 
 //! find out the sum of all the even numbers in array
-let data=[1,2,3,4,5,6,7,8,9,10]
+// let data=[1,2,3,4,5,6,7,8,9,10]
 
 // let result=data.filter(x=> x%2==0).reduce((acc,curnum)=>acc+curnum)
 // console.log(result);
@@ -134,3 +134,11 @@ let data=[1,2,3,4,5,6,7,8,9,10]
 // console.log(result);
 
 
+// let arr =[1,2,3,4,5]
+// let result = arr.filter(item=>item%2!=0)
+// .reduce((count,curr)=>count+1,0)
+// console.log(result);
+
+
+
+ 
