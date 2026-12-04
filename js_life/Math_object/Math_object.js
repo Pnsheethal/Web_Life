@@ -8,6 +8,8 @@
 
 //* Rounding values
 
+//* Math.round, floor, ceil,trunc,minand max,power,sqrt,cbrt,random,by using formula,abs(12)
+
 //*  1 Math.Round
 //~ value <.5 round down the value
 //~ value >=.5 rounds up the value

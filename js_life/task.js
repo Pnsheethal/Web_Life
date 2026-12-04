@@ -34,7 +34,8 @@
 // let date1 = new Date("2026-11-03")
 // let date2 = new Date("2026-11-15")
 // let diff=Math.abs(date2.getTime()-date1.getTime())
-// console.log(diff);
+// let days = diff / (1000 * 60 * 60 * 24);
+// console.log(days);
 
 
 //* 5. extract the random array elements

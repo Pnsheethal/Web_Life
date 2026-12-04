@@ -24,15 +24,15 @@
 
 //& handling the fetch by async and await
 let data = fetch('https://api.github.com/users')
-.then((result)=>{
-    return result.json()
-}).then((finaldata)=>{
-    console.log(finaldata);
+// .then((result)=>{
+//     return result.json()
+// }).then((finaldata)=>{
+//     console.log(finaldata);
     
-}).catch((error)=>{
-    console.log(error);
+// }).catch((error)=>{
+//     console.log(error);
     
-})
+// })
 
 
 // async function handling() {
