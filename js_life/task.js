@@ -87,21 +87,31 @@ const students = [
     { name: "Priya", marks: 78 },
     { name: "Kiran", marks: 65 }
 ];
-// 1. Filter students who passed (marks >= 35).
+//* 1. Filter students who passed (marks >= 35).
 // let passed_student = students.filter(pass=>pass.marks>=75)
 // console.log(passed_student);
 
-// 2. Find the student who scored the highest marks.
+//* 2. Find the student who scored the highest marks.
 // let highestStudent = students.reduce((highest, student) => {
 //     return student.marks > highest.marks ? student : highest;
 // });
 // console.log(highestStudent);
 
 
-// 3. Calculate the average marks.
-let average = students.reduce((sum, student) => {
-    return sum + student.marks;
-}, 0) / students.length;
+//* 3. Calculate the average marks.
+// let average = students.reduce((sum, student) => {
+//     return sum + student.marks;
+// }, 0) / students.length;
 
-console.log("Average Marks:", average);
+// console.log("Average Marks:", average);
+
+//* 4. Create a new array containing only student names
+// let update_nmaes = students.map(update=>update.name)
+// console.log(update_nmaes);
+
+
+//* 5. Sort students based on marks in descending order without modifying the original array.
+let newarray = [...students].sort((a,b)=>b.marks-a.marks)
+console.log(newarray);
+console.log(students);
 
