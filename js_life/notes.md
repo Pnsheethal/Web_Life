@@ -312,3 +312,94 @@ types:
 
 
         
+const cart = [
+    { id: 1, name: "Laptop", price: 50000, quantity: 1 },
+    { id: 2, name: "Mouse", price: 500, quantity: 2 },
+    { id: 3, name: "Keyboard", price: 1500, quantity: 1 }
+];
+
+// 1. Calculate the total cart value.
+let total = cart.reduce((sum, product) => {
+    return sum + (product.price * product.quantity);
+}, 0);
+
+console.log("Total Cart Value:", total);
+
+
+// 2. Find products whose price is greater than 1000.
+let expensiveProducts = cart.filter(product => product.price > 1000);
+
+console.log("Products above 1000:", expensiveProducts);
+
+
+// 3. Create a new array containing only product names.
+let productNames = cart.map(product => product.name);
+
+console.log("Product Names:", productNames);
+
+
+// 4. Find the product with ID 2.
+let selectedProduct = cart.find(product => product.id === 2);
+
+console.log("Product with ID 2:", selectedProduct);
+
+
+// 5. Increase the quantity of product ID 1 without directly modifying the original array.
+let updatedCart = cart.map(product => {
+    if (product.id === 1) {
+        return { ...product, quantity: product.quantity + 1 };
+    }
+    return product;
+});
+
+console.log("Updated Cart:", updatedCart);
+console.log("Original Cart:", cart);
+
+
+
+
+
+
+
+const students = [
+    { name: "Aadi", marks: 85 },
+    { name: "Rahul", marks: 75 },
+    { name: "Sneha", marks: 92 },
+    { name: "Priya", marks: 78 },
+    { name: "Kiran", marks: 65 }
+];
+
+// 1. Filter students who passed (marks >= 35).
+let passedStudents = students.filter(student => student.marks >= 35);
+
+console.log("Passed Students:", passedStudents);
+
+
+// 2. Find the student who scored the highest marks.
+let highestStudent = students.reduce((highest, student) => {
+    return student.marks > highest.marks ? student : highest;
+});
+
+console.log("Highest Scorer:", highestStudent);
+
+
+// 3. Calculate the average marks.
+let average = students.reduce((sum, student) => {
+    return sum + student.marks;
+}, 0) / students.length;
+
+console.log("Average Marks:", average);
+
+
+// 4. Create a new array containing only student names.
+let studentNames = students.map(student => student.name);
+
+console.log("Student Names:", studentNames);
+
+
+// 5. Sort students based on marks in descending order without modifying the original array.
+let sortedStudents = [...students].sort((a, b) => b.marks - a.marks);
+
+console.log("Sorted Students:", sortedStudents);
+
+console.log("Original Students:", students);

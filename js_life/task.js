@@ -44,4 +44,64 @@
 // console.log(arr[random]);
 
 
+// const cart = [
+//     { id: 1, name: "Laptop", price: 50000, quantity: 1 },
+//     { id: 2, name: "Mouse", price: 500, quantity: 2 },
+//     { id: 3, name: "Keyboard", price: 1500, quantity: 1 }
+// ];
+//* calculate the total sum
+// let total=cart.reduce((sum,product)=>{
+//     return sum+(product.price*product.quantity)
+// },0)
+// console.log(total);
+
+//* find the products whose price is greater than 1000
+// let Products =cart.filter(products=>products.price>1000)
+// console.log(Products);
+
+//* create a new array containg only product names
+// let productnames = cart.map(product=>product.name)
+// console.log(productnames);
+
+//* find the product with id 2
+// let productid = cart.filter(product=>product.id==2)
+// console.log(productid);
+
+//* increase the quantity of product without chanoing of the original array
+// let updatecart = cart.map(product => {
+//     if (product.id === 1) {
+//         return { ...product, quantity: product.quantity +1}
+          
+//     }
+//     return product
+// })
+
+// console.log(updatecart);
+// console.log(cart);
+
+
+const students = [
+    { name: "Aadi", marks: 85 },
+    { name: "Rahul", marks: 75 },
+    { name: "Sneha", marks: 92 },
+    { name: "Priya", marks: 78 },
+    { name: "Kiran", marks: 65 }
+];
+// 1. Filter students who passed (marks >= 35).
+// let passed_student = students.filter(pass=>pass.marks>=75)
+// console.log(passed_student);
+
+// 2. Find the student who scored the highest marks.
+// let highestStudent = students.reduce((highest, student) => {
+//     return student.marks > highest.marks ? student : highest;
+// });
+// console.log(highestStudent);
+
+
+// 3. Calculate the average marks.
+let average = students.reduce((sum, student) => {
+    return sum + student.marks;
+}, 0) / students.length;
+
+console.log("Average Marks:", average);
 
