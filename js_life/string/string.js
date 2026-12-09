@@ -79,19 +79,18 @@
 // let newStr = str1.concat(" ",str2," ", "Wonderful"," ","Language")
 // console.log(newStr);
 
-// *includes
+//*includes
 // let str = 'Javascript is a good language '
 // console.log(str.includes('is'));    //*true
 // console.log(str.includes('isthe')); //*false
 // console.log(str.includes('is',20)); //* the last one index
 
 
-//! indexof()
+//! indexof()  -- return the first occurance 
 // console.log(str.indexOf('a'));
-
 // console.log(str.indexOf('i')); //* index 7
 // console.log(str.indexOf('j'));  //* -1
-// console.log(str.indexOf('o',5));  //* starting index i can specify (17)
+// console.log(str.indexOf('g',8));  //* starting index i can specify (17)
 
 // ! lastindexof()
 // let a ='somu rajo'
@@ -121,7 +120,7 @@
 
 
 // ! trim
-// let str ="            javascript is a good language "
+// let str ="            javascript is a good language      "
 // console.log(str.length);
 // console.log(str.trim());
 
@@ -187,9 +186,9 @@
 // console.log(str);
 
 // ! slice
-// let str =" java script is wonderful language"
-// console.log(str.slice(0,4));  //* jav
-// console.log(str.slice(32,11));  //* empty string
+let str =" java script is wonderful language"
+// console.log(str.slice(4));  //* jav
+// console.log(str.slice(0,15));  //* empty string
 // console.log(str.slice(-15,-7));  //*derful l
 
 // ! substring()
@@ -197,7 +196,8 @@
 // console.log(str.substring(0,15));  //*javascript is 
 // console.log(str.substring(-5));  //*java script is wonderful language
 // //* it will accept from 0 
-// console.log(str.substring(22,11)); //*it will swap the index
+// console.log(str.substring(2
+// 2,11)); //*it will swap the index
 
 //^ problems 
 //& count the string without using len function
