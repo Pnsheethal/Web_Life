@@ -106,40 +106,24 @@
 
 
 //* task multple vedio
-let videos =  document.createElement('video')
-videos.setAttribute('loop',true)
-videos.setAttribute('controls',true)
-videos.setAttribute('autoplay',true)
-videos.setAttribute('width','1000')
-videos.setAttribute('height','1000')
-let source1 = document.createElement('source')
-source1.setAttribute('src',"https://www.pexels.com/download/video/40467236/")
-videos.append(source1)
-document.body.append(videos)
+// let videos =  document.createElement('video')
+// videos.setAttribute('loop',true)
+// videos.setAttribute('controls',true)
+// videos.setAttribute('autoplay',true)
+// videos.setAttribute('width','1000')
+// videos.setAttribute('height','1000')
 
+// let source1 = document.createElement('source')
+// source1.setAttribute('src',"https://www.pexels.com/download/video/40467236/")
 
-let videos1 =document.createElement('video')
-videos1.setAttribute('loop',true)
-videos1.setAttribute('controls',true)
-videos1.setAttribute('autoplay',true)
-videos1.setAttribute('width','1000')
-videos1.setAttribute('height','1000')
-let source2 =document.createElement('source')
-source2.setAttribute('src','https://www.pexels.com/download/video/40773257/')
-videos1.append(source2)
-document.body.append(videos1)
+// let source2 =document.createElement('source')
+// source2.setAttribute('src','https://www.pexels.com/download/video/40773257/')
 
+// let source3 = document.createElement('source')
+// source3.setAttribute('src','https://www.pexels.com/download/video/30148977/')
 
-let video2=document.createElement('video')
-video2.setAttribute('loop',true)
-video2.setAttribute('controls',true)
-video2.setAttribute('autoplay',true)
-video2.setAttribute('width','1000')
-video2.setAttribute('height','1000')
-let source3 = document.createElement('source')
-source3.setAttribute('src','https://www.pexels.com/download/video/30148977/')
-video2.append(source3)
-document.body.append(video2)
+// videos.append(source1,source2,source3)
+// document.body.append(videos)
 
 
 
