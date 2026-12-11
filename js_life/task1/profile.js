@@ -29,15 +29,27 @@ function handlingsubmit(e) {
 
 
     //* handling the output
-    let outputfield = document.getElementById('output')
+    let outputfield = document.getElementById('output');
 
-    //* applying css for the output
-    outputfield.style.border = '2px solid black'
-    outputfield.style.width = '390px'
-    outputfield.style.marginLeft='450px'
-    outputfield.style.marginTop='-200px'
-    outputfield.style.height='250px'
-    // outputfield.style.borderRadius='25px'
+    //* Applying CSS for output
+    outputfield.style.border = '1px solid #d1d5db';
+    outputfield.style.width = '390px';
+    outputfield.style.minHeight = '250px';
+    outputfield.style.padding = '25px';
+    outputfield.style.margin = '30px auto';
+    outputfield.style.marginTop = '-200px';
+
+    outputfield.style.borderRadius = '15px';
+    outputfield.style.backgroundColor = '#ffffff';
+    outputfield.style.boxShadow = '0 8px 25px rgba(0, 0, 0, 0.12)';
+
+    outputfield.style.fontFamily = 'Arial, sans-serif';
+    outputfield.style.fontSize = '16px';
+    outputfield.style.color = '#333333';
+
+    outputfield.style.boxSizing = 'border-box';
+    outputfield.style.transition = '0.3s';
+    
 
 
     outputfield.innerHTML = "Name: " + name + "<br>" +
@@ -51,9 +63,9 @@ function handlingsubmit(e) {
     img.style.width = '100px'
     img.style.height = '100px'
     img.style.borderRadius = '20px'
-    img.style.paddingLeft='250px'
-    img.style.paddingBottom='-500px'
-    img.style.borderColor="2px solid black"
+    img.style.paddingLeft = '250px'
+    img.style.paddingBottom = '-500px'
+    img.style.borderColor = "2px solid black"
     outputfield.append(img)
     // document.body.append(img)
 

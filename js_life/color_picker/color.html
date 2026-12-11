@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+
+    <style>
+        body {
+            margin: 0;
+        }
+
+        section {
+            width: 100%;
+            height: 100vh;
+            background-color: red;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            width: 350px;
+            padding: 30px;
+            border: 2px solid white;
+            border-radius: 15px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            color: aliceblue;
+            font-size: 25px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 40%;
+            padding: 5px;
+            margin-top: 10px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="sec">
+
+        <form action="">
+            <h1>Color Picker</h1>
+
+            <input type="text" id="input" placeholder="Enter the color">
+
+            <br><br>
+
+            <button id="btn1" type="button">Random Color</button>
+
+            <button id="btn2" type="button">Apply Color</button>
+        </form>
+
+    </section>
+
+    <script src="color.js"></script>
+
+</body>
+</html>
