@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+             width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            /* background-color: antiquewhite; */
+            font-style: bold;
+            letter-spacing: 2px;
+            color: red
+        }
+
+        label{
+            color: rgb(8, 57, 124);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-variant: small-caps;
+    
+        }
+        form{
+            justify-content: center;
+            /* border: 2px solid black; */
+        }
+    </style>
+</head>
+
+<body>
+
+    <section>
+        <div>
+            <h1>Registration Form</h1>
+            <form id="form">
+                <label>Name:   </label>
+                <input type="text" placeholder="Enter Your Name" id="name">
+                <br><br>
+                <label>Register_No:</label>
+                <input type="tel" placeholder="Roll_Number" id="roll">
+                <br><br>
+                <label>Mobile No:</label>
+                <input type="tel" placeholder="Enter your mobile number" id="mobile">
+                <br><br>
+                <label>Email: </label>
+                <input type="email" placeholder="Enter your email_id" id="email">
+                <br><br>
+                <label>Gender:</label> <br>
+                <input type="radio" id="gender">
+                <label>Male</label>
+                <input type="radio" name="" id="gender">
+                <label for="">Female</label>
+                <br><br>
+                <label for="">DOB</label>
+                <input type="date" id="date">
+                <br><br>
+                <label for="">Project:</label>
+                <textarea name="Project" id="project"></textarea>
+                <br><br>
+
+                <div id="btns">
+                    <button id="btn1">Submit</button>
+                    <button id="btn2">Reset</button>
+
+                </div>
+
+            </form>
+        </div>
+
+
+    </section>
+
+    <script src="./registration.js"></script>
+</body>
+
+</html>
