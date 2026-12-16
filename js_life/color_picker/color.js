@@ -10,7 +10,7 @@ let random=document.getElementById('btn1')
 Applybtn.addEventListener('click', function(e) {
     e.preventDefault();
     let value = input.value;
-    value = value === "white" ? "green":value;
+    value = value === "white" ? "black":value;
     section.style.backgroundColor = value;
     input.value = " ";
 

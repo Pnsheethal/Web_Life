@@ -9,8 +9,8 @@
     //  console.log(heading);
 
     //^ ii) getElementsByClassName()
-    // let heading =document.getElementsByClassName('head')
-    // console.log(heading);
+    let heading =document.getElementsByClassName('head')
+    console.log(heading);
     
 
     //^ iii) getElementsByTagName()

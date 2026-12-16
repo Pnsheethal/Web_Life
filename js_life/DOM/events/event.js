@@ -28,7 +28,7 @@ let btn =document.getElementById('btn')
     
 // })
 
-btn.addEventListener('mousedown',function(){
-    console.log("Mouse is down");
+// btn.addEventListener('mousedown',function(){
+//     console.log("Mouse is down");
     
-})
+// })

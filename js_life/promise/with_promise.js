@@ -82,8 +82,6 @@ function orderedfood(){
     }, 2000);
     })
 }
-
-
 function preparedfood(){7
     return new Promise ((resolve)=>{
         setTimeout(() => {

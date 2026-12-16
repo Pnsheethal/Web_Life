@@ -1,13 +1,13 @@
 // //^ synchronous code execution
 
-// // console.log("progrsm started");
-// // console.log("program mid");
-// // for (let i =0;i<102345;i++){
-// //     console.log("programming is loading....");
+// console.log("progrsm started");
+// console.log("program mid");
+// for (let i =0;i<102345;i++){
+//     console.log("programming is loading....");
     
-// // }
-// // console.log("dealing with data");
-// // console.log("programm is ended");
+// }
+// console.log("dealing with data");
+// console.log("programm is ended");
 
 // //&  here the problem is it will take to much time to execute
 
@@ -18,7 +18,7 @@
 // console.log("progrsm started");
 // console.log("program mid");
 // function handling(){
-//     // for (let i=0;i<12;i++)
+    // for (let i=0;i<12;i++)
 //     console.log("done with the programm");
 // }
 // clearTimeout(handling)
